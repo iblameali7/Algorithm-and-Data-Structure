@@ -1,0 +1,12 @@
+def is_sorted(arr, n):
+    if n == 1:
+        return True
+    if arr[n-1] < arr[n-2]:
+        return False
+    return is_sorted(arr, n-1)
+
+arr = [1, 2, 4, 7, 9]
+print("Sorted" if is_sorted(arr, len(arr)) else "Not sorted")
+
+#Time complexity: O(n) where n is the length of the array
+#Space complexity: O(n) due to recursive call stack

@@ -1,0 +1,9 @@
+def count(n):
+    if n == 0:
+        return 0
+    return 1 + count(n // 10)
+
+print(count(5729))
+
+#Time complexity: O(log n) where n is the input number
+#Space complexity: O(log n) due to recursive call stack

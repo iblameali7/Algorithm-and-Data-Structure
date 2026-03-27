@@ -1,0 +1,9 @@
+def reverse(n, rev=0):
+    if n == 0:
+        return rev
+    return reverse(n//10, rev*10 + n%10)
+
+print(reverse(1234))
+
+#Time complexity: O(log n) where n is the input number
+#Space complexity: O(log n) due to recursive call stack

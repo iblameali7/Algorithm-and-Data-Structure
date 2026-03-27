@@ -1,0 +1,11 @@
+def count_occurrences(arr, n, target):
+    if n == 0:
+        return 0
+    count = 1 if arr[n-1] == target else 0
+    return count + count_occurrences(arr, n-1, target)
+
+arr = [1, 2, 3, 2, 2, 5]
+print(count_occurrences(arr, len(arr), 2))
+
+#Time complexity: O(n) where n is the length of the array
+#Space complexity: O(n) due to recursive call stack

@@ -1,0 +1,12 @@
+def linear_search(arr, n, target):
+    if n == 0:
+        return False
+    if arr[n-1] == target:
+        return True
+    return linear_search(arr, n-1, target)
+
+arr = [4, 7, 1, 9, 3]
+print("Found" if linear_search(arr, len(arr), 9) else "Not found")
+
+#Time complexity: O(n) where n is the length of the array
+#Space complexity: O(n) due to recursive call stack
